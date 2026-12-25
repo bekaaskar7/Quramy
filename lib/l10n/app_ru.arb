@@ -1,0 +1,151 @@
+{
+  "@@locale": "ru",
+  "appTagline": "Состав, понятный всей семье",
+  "tabScan": "Скан",
+  "tabFamily": "Семья",
+  "tabHistory": "Журнал",
+  "tabProfile": "Профиль",
+  "signIn": "Войти",
+  "register": "Создать аккаунт",
+  "toRegister": "Нет аккаунта? Создать",
+  "toSignIn": "Уже есть аккаунт? Войти",
+  "signOut": "Выйти из аккаунта",
+  "name": "Имя",
+  "email": "Email",
+  "password": "Пароль",
+  "showPassword": "Показать пароль",
+  "city": "Город",
+  "phone": "Телефон",
+  "errRequired": "Заполните это поле",
+  "errEmail": "Проверьте адрес почты",
+  "errPassword": "Не меньше 6 символов",
+  "errBarcode": "Проверьте цифры: такого штрихкода не бывает",
+  "scanTitle": "Наведите на штрихкод",
+  "scanManual": "Введите цифры",
+  "barcode": "Штрихкод",
+  "check": "Проверить",
+  "cameraOff": "Камера недоступна. Разрешите доступ в настройках телефона или введите цифры штрихкода.",
+  "loading": "Читаем состав",
+  "retry": "Повторить",
+  "save": "Сохранить",
+  "saved": "Сохранено",
+  "delete": "Удалить",
+  "cancel": "Отмена",
+  "open": "Открыть",
+  "familyEmpty": "Добавьте первого человека и отметьте, что ему нельзя",
+  "addMember": "Добавить человека",
+  "editMember": "Изменить",
+  "deleteMember": "Удалить {name}? Это нельзя отменить.",
+  "@deleteMember": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "mustAvoid": "Что нельзя",
+  "noAllergies": "Запретов не отмечено",
+  "historyEmpty": "Здесь появятся проверенные продукты",
+  "historyNoDanger": "Опасных продуктов не было",
+  "onlyDanger": "Только опасные",
+  "unnamedProduct": "Продукт без названия",
+  "notFoundTitle": "Этого продукта нет в базе",
+  "notFoundBody": "Прочитайте состав на упаковке и отметьте аллергены сами. Мы запомним.",
+  "enterComposition": "Отметить состав с упаковки",
+  "productName": "Название продукта",
+  "containsLabel": "Есть в составе",
+  "tracesLabel": "Может содержать следы",
+  "ingredients": "Состав",
+  "fromLabel": "Состав отмечен вами с упаковки",
+  "fromBase": "Данные: Open Food Facts. Состав могли изменить, сверяйтесь с упаковкой.",
+  "nobodyTitle": "Для кого проверяем?",
+  "language": "Язык",
+  "theme": "Тема",
+  "themeSystem": "Авто",
+  "themeLight": "Светлая",
+  "themeDark": "Тёмная",
+  "settings": "Настройки",
+  "verdictTitle": "{level, select, danger{Нельзя} traces{Осторожно} limit{Не подходит} unknown{Нет данных} other{Подходит}}",
+  "@verdictTitle": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "verdictBody": "{level, select, danger{Есть в составе} traces{Возможны следы} limit{Выше нормы} unknown{В базе не хватает данных об этом продукте} other{Запретов из списка не нашли}}",
+  "@verdictBody": {
+    "placeholders": {
+      "level": {
+        "type": "String"
+      }
+    }
+  },
+  "allergen": "{key, select, milk{Молоко} nuts{Орехи} peanuts{Арахис} gluten{Глютен} eggs{Яйца} soybeans{Соя} fish{Рыба} crustaceans{Ракообразные} molluscs{Моллюски} sesame{Кунжут} mustard{Горчица} celery{Сельдерей} lupin{Люпин} other{Сульфиты}}",
+  "@allergen": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "failure": "{code, select, network{Нет связи. Проверьте интернет и повторите.} timeout{Сервер долго не отвечает. Повторите ещё раз.} server{Сервер ответил ошибкой. Повторите чуть позже.} tooManyRequests{Слишком много попыток. Подождите минуту.} invalidCredentials{Неверная почта или пароль.} emailInUse{Эта почта уже зарегистрирована. Войдите.} weakPassword{Слишком простой пароль.} invalidEmail{Проверьте адрес почты.} permission{Нет доступа. Войдите в аккаунт заново.} savedOffline{Нет связи. Сохранили на телефоне, отправим позже.} other{Что-то пошло не так. Повторите ещё раз.}}",
+  "@failure": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "limitsTitle": "Нормы на 100 г",
+  "limitsHint": "Укажите, сколько можно самое большее. Пустое поле не проверяем.",
+  "nutritionTitle": "Пищевая ценность на 100 г",
+  "errNumber": "Число от 0 до {max}",
+  "@errNumber": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "nutrient": "{key, select, kcal{Калории} protein{Белки} fat{Жиры} carbs{Углеводы} sugar{Сахар} other{Соль}}",
+  "@nutrient": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "unit": "{key, select, kcal{ккал} other{г}}",
+  "@unit": {
+    "placeholders": {
+      "key": {
+        "type": "String"
+      }
+    }
+  },
+  "overLimit": "{name}: {value}, можно до {limit}",
+  "@overLimit": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      },
+      "limit": {
+        "type": "String"
+      }
+    }
+  },
+  "note": "Что делать при реакции",
+  "noteHint": "Покажем, если продукт опасен",
+  "checkedCount": "Проверено продуктов: {count}",
+  "@checkedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  }
+}

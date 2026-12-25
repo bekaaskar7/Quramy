@@ -1,0 +1,7 @@
+targets:
+  $default:
+    builders:
+      retrofit_generator:
+        generate_for: [lib/services/food_api.dart]
+      json_serializable:
+        generate_for: [lib/models/product_dto.dart]
